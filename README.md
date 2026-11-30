@@ -13,3 +13,9 @@ This repository contains 8 TypeScript practice problems covering fundamental to 
 ### Learning Goal
 
 The main goal of these exercises is to improve my TypeScript fundamentals, understand type safety, and build problem-solving skills through practical coding.
+
+## Two blog files links
+
+`https://github.com/amenaakter31/Solutions/blob/main/type-vs-interface.md `
+
+`https://github.com/amenaakter31/Solutions/blob/main/type-narrowing.md`  
