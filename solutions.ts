@@ -11,7 +11,7 @@ function multiplyValue(a: number, b: number = 2): number {
 function processInput(data : string | number | boolean) {
 
     if(typeof data === "string"){
-        return `${data.toLowerCase()}`;
+        return `${data.trim().toLowerCase()}`;
     } else if(typeof data === "number"){
         return data * 10;
     } else if(typeof data === "boolean"){
