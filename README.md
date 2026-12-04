@@ -16,6 +16,6 @@ The main goal of these exercises is to improve my TypeScript fundamentals, under
 
 ## Two blog files links
 
-`https://github.com/amenaakter31/Solutions/blob/main/type-vs-interface.md `
+`https://github.com/amenaakter31/Solutions/blob/main/type-vs-interface.md`
 
 `https://github.com/amenaakter31/Solutions/blob/main/type-narrowing.md`  

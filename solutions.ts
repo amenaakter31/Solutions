@@ -1,6 +1,6 @@
 //* solution1
 
-function multiply(a: number, b: number = 2): number {
+function multiplyValue(a: number, b: number = 2): number {
     return a * b;
 }
 
@@ -11,14 +11,14 @@ function multiply(a: number, b: number = 2): number {
 function processInput(data : string | number | boolean) {
 
     if(typeof data === "string"){
-        return `"${data.toLowerCase()}"`;
+        return `${data.toLowerCase()}`;
     } else if(typeof data === "number"){
         return data * 10;
     } else if(typeof data === "boolean"){
         if(data === true){
-            return `"Active"`;
+            return "Active";
         } else {
-            return `"Inactive"`;
+            return "Inactive";
         }
     }
 }
@@ -31,7 +31,7 @@ function formatCoordinate ( data : readonly [number, number, string]): string {
     const longitude:number = data[1];
     const locationName : string = data[2];
     
-    return `"Location: ${locationName} (${latitude}, ${longitude})"`
+    return `Location: ${locationName} (${latitude}, ${longitude})`;
 }
 
 
@@ -85,7 +85,7 @@ const users = [
 //* solution7
 
 class Employee{
-   public name: string;
+   protected name: string;
    private baseSalary: number;
 
    constructor(name: string, baseSalary: number){
@@ -94,7 +94,7 @@ class Employee{
    }
 
    getDetails(): string {
-    return `"Employee: ${this.name}, Base salary: ${this.baseSalary}"`;
+    return `Employee: ${this.name}, Base Salary: ${this.baseSalary}`;
    }
 }
 
@@ -106,8 +106,8 @@ class Manager extends Employee{
         this.department = department;
     }
     
-    getRoleInfo() {
-        return `"Manager of ${this.department}: ${this.name}"`;
+    getRoleInfo(): string {
+        return `Manager of ${this.department}: ${this.name}`;
     }
 
 }
